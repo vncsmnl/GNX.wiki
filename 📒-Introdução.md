@@ -1,7 +1,0 @@
-Meu objetivo ao criar este Wiki é proporcionar um espaço definitivo que reúna de forma abrangente os tópicos mais relevantes relacionados ao desbloqueio do Nintendo Switch em um único lugar.
-
-Há uma quantidade considerável de informações duvidosas sobre desbloqueio na internet, e, às vezes, pode ser intimidante para iniciantes ter confiança para realizar os procedimentos. No entanto, não se preocupe! A maioria dos processos que você, membro do GNX, precisa executar não apresenta um grande risco de inutilizar seu console ou algo parecido. Claro, sempre há algum risco, mas ele é mínimo.
-
-Como você pode perceber, todos esses tutoriais são voltados para aqueles que utilizam o pacote GNX. Portanto, posso garantir soluções apenas para os usuários desse pacote. No entanto, muitas informações são universais, independentemente de você não usar nenhum pacote e "montar seu próprio atmosphere" ou usar pacotes de terceiros. Mas é importante mencionar que tudo o que faço/aprendi foi com base no uso do GNX como pacote no meu próprio Nintendo Switch.
-
-🏛️ Quanto à organização, como as informações serão dispostas aqui? Elas serão divididas em tópicos para que você possa encontrar o que procura de forma mais eficiente, sem a necessidade de percorrer todo o conteúdo. A maioria dos tutoriais em vídeo costuma ficar desatualizada rapidamente, mas, cientes da preferência da maioria por esse formato, tentarei disponibilizar sugestões de vídeos de qualidade nos tópicos que considerar relevantes, como o de atualização, por exemplo. Bem, então, mãos à obra!
