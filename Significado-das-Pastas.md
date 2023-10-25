@@ -1,5 +1,3 @@
-# Significado das Pastas
-
 Os pacotes como o **GNX, o CNX e o Black Pear**l vêm configurados de maneira a tornar as coisas mais práticas e "mastigadas" possíveis, porém, se você quiser entender melhor para que serve cada coisa do seu cartão SD, você veio ao lugar certo. Tentarei aqui, de forma bastante resumida, explicar a utilidade de cada componente do pacote.
 
 ---
