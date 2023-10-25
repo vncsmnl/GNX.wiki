@@ -1,5 +1,4 @@
-📒 Introdução
-Meu intuito com a criação desse Notion é fornecer um espaço, meio que definitivo, que compile todos os assuntos mais pertinentes em relação ao desbloqueio do Nintendo Switch em um só lugar.
+Meu intuito com a criação desse Wiki é fornecer um espaço, meio que definitivo, que compile todos os assuntos mais pertinentes em relação ao desbloqueio do Nintendo Switch em um só lugar.
 O guia feito pelo nosso querido Goma é perfeito para as pessoas que querem desbloquear seu Nintendo Switch e precisam de um pontapé inicial, porém diariamente várias dúvidas surgem no Discord e no Grupo do Facebook e não existe, ainda, um arquivo que junte as resoluções desses problemas de uma forma a facilitar ao usuário encontrar a resposta para o seu problema sem precisar, ativamente, depender da resposta de alguém.
 Esse trabalho é fruto da compilação de trabalhos de outros criadores, mais notadamente o próprio Goma e do Vini (Avassalador), criador do canal Nintendo Unlock, e também da experiência que eu obtive convivendo no servidor do Discord e no grupo do Facebook. E grande parte da motivação para a criação dessa página é justamente minha tentativa de tentar devolver à comunidade todo o conhecimento e suporte que eu obtive nesse tempo em que sou dono de um Nintendo Switch.
 
