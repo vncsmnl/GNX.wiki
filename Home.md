@@ -1,0 +1,13 @@
+📒 Introdução
+Meu intuito com a criação desse Notion é fornecer um espaço, meio que definitivo, que compile todos os assuntos mais pertinentes em relação ao desbloqueio do Nintendo Switch em um só lugar.
+O guia feito pelo nosso querido Goma é perfeito para as pessoas que querem desbloquear seu Nintendo Switch e precisam de um pontapé inicial, porém diariamente várias dúvidas surgem no Discord e no Grupo do Facebook e não existe, ainda, um arquivo que junte as resoluções desses problemas de uma forma a facilitar ao usuário encontrar a resposta para o seu problema sem precisar, ativamente, depender da resposta de alguém.
+Esse trabalho é fruto da compilação de trabalhos de outros criadores, mais notadamente o próprio Goma e do Vini (Avassalador), criador do canal Nintendo Unlock, e também da experiência que eu obtive convivendo no servidor do Discord e no grupo do Facebook. E grande parte da motivação para a criação dessa página é justamente minha tentativa de tentar devolver à comunidade todo o conhecimento e suporte que eu obtive nesse tempo em que sou dono de um Nintendo Switch.
+
+Existe muito material no mínimo duvidoso acerca de desbloqueio pela Internet, e as vezes fica difícil você, sendo um iniciante, ter confiança de realizar os processos.
+Mas não tenha medo! A maioria dos processos que você, usuário do GNX, precisa fazer não possuem riscos grandes de brickarem seu console ou algo assim. Óbvio que SEMPRE existe risco, mas eles são pequenos.
+
+Como você pode perceber, todo esses tutoriais são destinados a quem usa o pacote GNX. Então eu só consigo garantir algumas soluções se você utiliza o pacote. Claro que muita coisa é universal, independente se você não usa pacote nenhum e "montou o seu próprio atmosphere", se usa pacote de outros, enfim. Mas só dando esse disclaimer que tudo que eu faço/aprendi foi usando o GNX como pacote no meu próprio Nintendo Switch.
+
+🏛️ Organização
+E como será organizado as coisas aqui? Vou deixar as informações separadas em tópicos, aí você consegue encontrar mais facilmente o que você procura sem precisar passar por toda a informação. A maioria dos tutoriais por vídeo ficam desatualizados muito rápido, mas sabendo da preferência da grande maioria por tutoriais em vídeo, vou tentar ao máximo deixar algumas sugestões de vídeos, que sei que são bons, nos tópicos que eu julgar serem interessantes, como o de atualização, por exemplo.
+Bom, então vamos lá!
